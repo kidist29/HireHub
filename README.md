@@ -1,6 +1,6 @@
 # HireHub
 
-## Job Board and Fair Hiring Process
+## Job Board and Applicant Tracking
 
 HireHub is a job board and applicant tracking system developed as part of the OliSD Internship Program.
 
